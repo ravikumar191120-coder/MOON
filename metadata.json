@@ -1,0 +1,6 @@
+{
+  "name": "Infinite Full Moon — MMVIII",
+  "description": "An interactive 40-second cinematic celestial journey uniting two 2008 lunar phases through orbital fusion, cosmic storm, and Kintsugi gold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
